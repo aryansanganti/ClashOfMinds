@@ -1,14 +1,10 @@
-# ⚔️ Clash of Minds
-### Turn Your Knowledge into Power
+# Clash of Minds
 
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?logo=vite&logoColor=white)
-![Gemini](https://img.shields.io/badge/Powered%20by-Gemini%20Pro-8E75B2)
+A study game that turns notes and PDFs into quiz battles. Correct answers damage the opponent, and missed questions go into a review queue.
 
-**Clash of Minds** is an AI-powered RPG that transforms your study notes, PDFs, and textbooks into epic boss battles. By combining the reasoning power of **Google Gemini 2.0** with real-time asset generation, we turn the mundane act of studying into an engaging, high-stakes adventure.
+[Hosted app](https://clashofminds.vercel.app/) · The hosted app requires Google sign-in.
 
----
+**Try the solo flow** · Sign in, paste a short set of notes, start a solo battle, and answer a question. Miss a question to see it recorded for review in the Grimoire. The main menu currently exposes the solo flow.
 
 ## 🌟 Key Features
 
@@ -16,12 +12,6 @@
 Upload any document or paste a topic, and our AI Director constructs a unique dungeon just for you.
 - **Context-Aware Questions**: Every enemy attack is a quiz question derived directly from your material.
 - **Visual Storytelling**: Bosses and environments are generated on the fly to match the theme of your study topic.
-
-### ⚔️ Multiplayer Raids (Co-op)
-Don't study alone! Team up with a friend in **Raid Mode**.
-- **Shared Boss HP**: Work together to take down massive Raid Bosses.
-- **Real-Time Sync**: Instant state synchronization for a seamless cross-device experience.
-- **Support Roles**: Heal your partner or buff their attacks by answering correctly.
 
 ### 📜 The Grimoire (Smart Review)
 Your personal spellbook of knowledge.
@@ -44,8 +34,8 @@ Experience a visually immersive world.
 ## 🛠️ How It Works
 
 1.  **Ingestion**: You provide the source material (Text, PDF, or Image).
-2.  **Reasoning**: **Gemini 2.0 Pro** analyzes the content to extract key facts and generate a game script (manifest).
-3.  **Visualization**: **Gemini 2.5 Flash** generates assets in parallel threads—Player, Background, and Bosses.
+2.  **Reasoning**: **Gemini** analyzes the content to extract key facts and generate a game script (manifest).
+3.  **Visualization**: **Gemini** generates assets in parallel threads—Player, Background, and Bosses.
 4.  **Battle**: You fight through the "dungeon". Correct answers deal damage; incorrect answers hurt you.
 5.  **Growth**: Performance data is saved to your local stats and the Grimoire for future review.
 
@@ -61,8 +51,8 @@ Experience a visually immersive world.
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/yourusername/clash-of-minds.git
-    cd clash-of-minds
+    git clone https://github.com/aryansanganti/ClashOfMinds.git
+    cd ClashOfMinds
     ```
 
 2.  **Install dependencies**
@@ -74,7 +64,7 @@ Experience a visually immersive world.
     Create a `.env` file in the root directory:
     ```env
     # Your Gemini API Key (Required)
-    VITE_GEMINI_API_KEY=your_api_key_here
+    GEMINI_API_KEY=your_local_development_key
 
     # WebSocket Server URL (Optional - for Production)
     # Leave empty for local development to use the proxy
@@ -98,7 +88,7 @@ Experience a visually immersive world.
 ## 🏗️ Tech Stack
 
 - **Frontend**: React 19, Vite, TailwindCSS
-- **AI Core**: Google GenAI SDK (Gemini 2.0 Pro & Flash)
+- **AI Core**: Google GenAI SDK (Gemini)
 - **Backend (Real-time)**: Node.js, Express, Socket.IO
 - **State Management**: React Context + LocalStorage Persistence
 - **Icons**: Heroicons & Lucide React
